@@ -1,0 +1,6 @@
+build/
+__pycache__
+.py-build-cmake_cache/
+.pytest_cache/
+.venv/
+.vs/
